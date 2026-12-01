@@ -1168,6 +1168,7 @@
     "time/duration": "وقت/مدة",
     "time/endOf": "وقت/نهاية",
     "time/format": "وقت/تنسيق",
+    "time/format-locale": "وقت/تنسيق-محلي",
     "time/hour": "وقت/ساعة",
     "time/isAfter": "وقت/بعد",
     "time/isBefore": "وقت/قبل",
