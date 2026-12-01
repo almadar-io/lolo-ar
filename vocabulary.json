@@ -1159,6 +1159,7 @@
     "str/upper": "نص/كبير",
     "str/uri-component-valid": "نص/مكون_عنوان_صالح",
     "tar/entries": "تار/مدخلات",
+    "locale/set": "لغة/تعيين",
     "theme/clear": "مظهر/مسح",
     "theme/set": "مظهر/تعيين",
     "time/add": "وقت/إضافة",
