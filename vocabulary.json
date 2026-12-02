@@ -936,6 +936,7 @@
     "object/clone": "كائن/استنساخ",
     "object/deepClone": "كائن/استنساخ_عميق",
     "object/deepMerge": "كائن/دمج_عميق",
+    "object/diff": "كائن/فرق",
     "object/entries": "كائن/إدخالات",
     "object/equals": "كائن/يساوي",
     "object/filter": "كائن/تصفية",
