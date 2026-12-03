@@ -152,7 +152,8 @@
     "ensures": "يضمن",
     "index": "فهرس",
     "derived": "مشتق",
-    "display": "عرض"
+    "display": "عرض",
+    "onDelete": "عند_الحذف"
   },
   "sigils": {
     "entity": "كيان",
