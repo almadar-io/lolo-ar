@@ -3,7 +3,7 @@
   "version": "2.6.0",
   "orbRelease": { "severity": "normal" },
   "description": "Arabic (العربية) language pack for the Almadar .lolo/.orb language — write and read programs in Arabic.",
-  "license": "BSL-1.1",
+  "license": "FSL-1.1-ALv2",
   "repository": {
     "type": "git",
     "url": "https://github.com/almadar-io/lolo-ar.git"
