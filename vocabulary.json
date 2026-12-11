@@ -381,6 +381,7 @@
     "foreignKey": "مفتاح_أجنبي",
     "formPattern": "نمط_النموذج",
     "formatLocale": "لغة_التنسيق",
+    "currency": "عملة",
     "forwardedFrom": "موجه_من",
     "from": "من",
     "fs": "ملفات",
