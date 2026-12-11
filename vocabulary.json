@@ -628,6 +628,7 @@
     "places": "أماكن",
     "protocols": "بروتوكولات",
     "serverListens": "استماعات_الخادم",
+    "serverInputs": "مدخلات_الخادم",
     "listen": "استماع",
     "record": "قيد_سجلي",
     "typeContractVersion": "إصدار_عقد_الأنواع",
