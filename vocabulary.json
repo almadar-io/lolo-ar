@@ -880,6 +880,7 @@
     "kernel/apply": "نواة/تطبيق",
     "kernel/frame": "نواة/إطار",
     "kernel/guards": "نواة/حراس",
+    "kernel/index": "نواة/جدول",
     "kernel/stamp": "نواة/ختم",
     "kernel/step": "نواة/خطوة",
     "kernel/submit": "نواة/تقديم",
