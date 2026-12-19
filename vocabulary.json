@@ -118,7 +118,6 @@
     "self": "ذاتي",
     "background": "خلفي",
     "visible": "مرئي",
-    "hot": "ساخن",
     "store": "مخزن"
   },
   "categories": {},
@@ -437,7 +436,6 @@
     "label": "تسمية",
     "lazy": "مؤجل",
     "lazyPages": "صفحات_مؤجلة",
-    "hot": "ساخن",
     "themeDefinitions": "تعريفات_السمات",
     "ledger": "سجل",
     "linkedEntity": "كيان_مرتبط",
