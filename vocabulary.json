@@ -446,6 +446,8 @@
     "pagePaths": "مسارات_الصفحات",
     "roleFields": "حقول_الأدوار",
     "traitRefs": "مراجع_السمات",
+    "eventIdRenames": "معرفات_أحداث_معاد_تسميتها",
+    "eventNames": "أسماء_الأحداث",
     "listPattern": "نمط_القائمة",
     "listened": "مسموع",
     "listens": "يستمع",
